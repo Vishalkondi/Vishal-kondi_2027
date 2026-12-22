@@ -11,6 +11,7 @@ Personal portfolio site. Plain HTML, CSS and JavaScript, with no build step.
 | `index.html` | All content, styles and script |
 | `icons.svg` | Icon sprite used by the page |
 | `me.jpg` | Profile photo |
+| `aramus.png` | Aramus logo in Work Experience |
 | `fonts/geist.woff2` | Geist font, self-hosted |
 
 ## Run locally
