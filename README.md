@@ -12,6 +12,7 @@ Personal portfolio site. Plain HTML, CSS and JavaScript, with no build step.
 | `icons.svg` | Icon sprite used by the page |
 | `me.jpg` | Profile photo |
 | `aramus.png` | Aramus logo in Work Experience |
+| `vvpiet.png` | College logo in Education |
 | `fonts/geist.woff2` | Geist font, self-hosted |
 
 ## Run locally
